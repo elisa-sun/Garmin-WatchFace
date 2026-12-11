@@ -1,3 +1,5 @@
 <drawables>
-    <bitmap id="LauncherIcon" filename="launcher_icon.png" />
+    <bitmap id="PetHungry" filename="01-WatchFaces/01-Solar/Design/hungry.png" />
+    <bitmap id="PetNeutral" filename="01-WatchFaces/01-Solar/Design/neutral.png" />
+    <bitmap id="PetHappy" filename="01-WatchFaces/01-Solar/Design/happy.png" />
 </drawables>
