@@ -1,5 +1,5 @@
 <drawables>
-    <bitmap id="PetHungry" filename="01-WatchFaces/01-Solar/Design/hungry.png" />
-    <bitmap id="PetNeutral" filename="01-WatchFaces/01-Solar/Design/neutral.png" />
-    <bitmap id="PetHappy" filename="01-WatchFaces/01-Solar/Design/happy.png" />
+    <bitmap id="PetHungry" filename="hungry.png" />
+    <bitmap id="PetNeutral" filename="neutral.png" />
+    <bitmap id="PetHappy" filename="happy.png" />
 </drawables>
